@@ -1,0 +1,33 @@
+{
+	"name": "database",
+	"version": "0.0.0",
+	"type": "module",
+	"private": true,
+	"exports": {
+		".": "./src/index.ts",
+		"./schema": "./src/schema.ts",
+		"./client": "./src/client.ts",
+		"./migrate": "./src/migrate.ts",
+		"./seeds": "./src/seeds.ts"
+	},
+	"scripts": {
+		"db:generate": "drizzle-kit generate",
+		"fmt": "oxfmt --write",
+		"fmt:check": "oxfmt --check",
+		"lint": "oxlint",
+		"test": "vitest"
+	},
+	"dependencies": {
+		"better-sqlite3": "latest",
+		"drizzle-orm": "latest"
+	},
+	"devDependencies": {
+		"@types/better-sqlite3": "latest",
+		"@types/node": "latest",
+		"drizzle-kit": "latest",
+		"oxfmt": "latest",
+		"oxlint": "latest",
+		"typescript": "latest",
+		"vitest": "latest"
+	}
+}

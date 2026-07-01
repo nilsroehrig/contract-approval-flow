@@ -1,0 +1,14 @@
+{
+  "name": "clean-architecture-code",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "SALESFRONT_DATABASE_URL=../../.contract-approval-flow.db BOSSMOVE_DATABASE_URL=../../.contract-approval-flow.db pnpm --parallel --filter salesfront --filter bossmove dev",
+    "check": "pnpm -r --if-present check",
+    "test": "pnpm -r --if-present test",
+    "lint": "pnpm -r --if-present lint",
+    "fmt": "pnpm -r --if-present fmt && pnpm -r --if-present format",
+    "fmt:check": "pnpm -r --if-present fmt:check && pnpm -r --if-present lint"
+  },
+  "packageManager": "pnpm@10.33.4"
+}

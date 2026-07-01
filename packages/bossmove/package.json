@@ -1,0 +1,31 @@
+{
+	"name": "bossmove",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite-node src/server.ts",
+		"lint": "oxlint",
+		"fmt": "oxfmt --write",
+		"fmt:check": "oxfmt --check",
+		"test": "vitest"
+	},
+	"dependencies": {
+		"awilix": "^13.0.5",
+		"contract-approval-flow": "workspace:*",
+		"database": "workspace:*",
+		"drizzle-orm": "latest",
+		"express": "^5.2.1"
+	},
+	"devDependencies": {
+		"@types/express": "^5.0.6",
+		"@types/node": "latest",
+		"@types/supertest": "^6.0.3",
+		"oxfmt": "latest",
+		"oxlint": "latest",
+		"supertest": "^7.1.4",
+		"typescript": "latest",
+		"vite-node": "^6.0.0",
+		"vitest": "^4.1.9"
+	}
+}

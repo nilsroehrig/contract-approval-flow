@@ -1,0 +1,32 @@
+{
+	"name": "contract-approval-flow",
+	"version": "1.0.0",
+	"description": "",
+	"keywords": [],
+	"license": "ISC",
+	"author": "",
+	"type": "module",
+	"exports": {
+		"./domain": "./src/domain.ts",
+		"./errors": "./src/errors.ts",
+		"./ports/in": "./src/ports-in.ts",
+		"./ports/out": "./src/ports-out.ts",
+		"./use-cases": "./src/use-cases.ts"
+	},
+	"scripts": {
+		"fmt": "oxfmt",
+		"fmt:check": "oxfmt --check",
+		"lint": "oxlint",
+		"lint:fix": "oxlint --fix",
+		"test": "vitest"
+	},
+	"devDependencies": {
+		"oxfmt": "^0.56.0",
+		"oxlint": "^1.71.0",
+		"oxlint-tsgolint": "^0.23.0",
+		"typescript": "^6.0.3",
+		"vite-node": "^6.0.0",
+		"vitest": "^4.1.9"
+	},
+	"packageManager": "pnpm@10.33.4"
+}
